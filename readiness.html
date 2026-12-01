@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site Assessment &amp; Guest-Ready Setup | MAIDEN</title>
+<meta name="description" content="How MAIDEN assesses a new space on the first visit, and the Guest-Ready Setup checklist for short-term rental hosts in Greater Edmonton.">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBFAF5;--ink:#16211D;--ink-soft:#54645D;--line:#D8E1DC;--pine:#037269;--pine-deep:#0A4A40;--sage:#DCE8E1;--sage-deep:#B9D0C4;--white:#FFFFFF;--clay:#A8622E;--plum:#7D4D66;
+--display:"Fraunces",Georgia,serif;--body:"Nunito",system-ui,-apple-system,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding-inline:20px}
+a{color:var(--pine)}
+button,input,select,textarea{font:inherit}
+:focus-visible{outline:2px solid var(--pine);outline-offset:2px}
+header.site{background:var(--white);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:44px;height:44px}
+.brand span{font-family:var(--display);font-weight:700;letter-spacing:.1em;font-size:20px}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--pine);cursor:pointer;font-size:15px}
+.btn-primary{background:var(--pine);color:var(--white)}
+.btn-ghost{background:transparent;color:var(--pine)}
+.hero{padding-block:40px 24px}
+.eyebrow{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--pine)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(30px,5vw,44px);line-height:1.12;margin:8px 0 12px;text-wrap:balance}
+h2{font-family:var(--display);font-weight:500;font-size:24px;margin:0;text-wrap:balance}
+h3{font-family:var(--display);font-weight:500;font-size:18px;margin:0}
+.lede{max-width:62ch;color:var(--ink-soft);font-size:17px;margin:0}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+.pillar{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:16px}
+.pillar p{margin:6px 0 0;color:var(--ink-soft);font-size:15px}
+.tool{border-top:1px solid var(--line);padding-block:28px 48px}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin:16px 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tabs button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--white);color:var(--ink);cursor:pointer;font-weight:600;font-size:14px}
+.tabs button[aria-pressed="true"]{background:var(--pine);border-color:var(--pine);color:var(--white)}
+.prints{display:flex;gap:8px;flex-wrap:wrap}
+.prints .btn{font-size:14px;padding:8px 14px}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+label.f{display:grid;gap:3px;font-size:12px;font-weight:700;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.06em}
+label.f input,label.f select{padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--white);color:var(--ink);font-size:15px;text-transform:none;letter-spacing:0;font-weight:400;min-width:0}
+.progress{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:16px 0 4px}
+.progress i{display:block;height:100%;width:0;background:var(--pine);transition:width .3s}
+.ptext{font-size:13px;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.gate{margin-top:28px;display:grid;gap:12px}
+.gh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.step{font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--pine)}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.note{font-size:13px;color:var(--ink-soft);margin:0}
+ul.cl{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+ul.cl li label{display:flex;gap:9px;align-items:flex-start;padding:3px 0;cursor:pointer}
+ul.cl input{margin-top:4px;width:16px;height:16px;accent-color:var(--pine);flex:none}
+ul.cl input:checked+span{color:var(--ink-soft);text-decoration:line-through}
+.twocol{columns:2 240px;column-gap:24px}
+.twocol li{break-inside:avoid}
+.tests{width:100%;border-collapse:collapse;font-size:15px}
+.tests td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.tests tr:last-child td{border-bottom:0}
+.tests small{display:block;color:var(--ink-soft);font-size:13px}
+.pf{display:flex;gap:4px;justify-content:flex-end}
+.pf button{padding:5px 9px;border:1px solid var(--line);background:var(--cream);color:var(--ink);border-radius:5px;cursor:pointer;font-size:12px;font-weight:800}
+.pf button.on[data-v="pass"]{background:var(--pine);border-color:var(--pine);color:var(--white)}
+.pf button.on[data-v="fail"]{background:var(--clay);border-color:var(--clay);color:var(--white)}
+.pf button.on[data-v="na"]{background:var(--sage-deep);border-color:var(--sage-deep)}
+.pfp{display:none}
+.bedgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.linen{overflow-x:auto;margin-top:12px}
+table.lt{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+table.lt th,table.lt td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
+table.lt th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+table.lt td.n{text-align:right}
+.rooms{display:grid;gap:12px}
+.room{display:grid;gap:10px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.cat h4{margin:0 0 4px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.cat h4.P{color:var(--pine)}.cat h4.D{color:var(--plum)}.cat h4.C{color:var(--clay)}
+textarea{width:100%;min-height:90px;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--white);color:var(--ink)}
+.linkbtn{background:none;border:0;color:var(--ink-soft);text-decoration:underline;cursor:pointer;font-size:13px;padding:0}
+.cta{background:var(--pine);color:var(--white);border-radius:14px;padding:24px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;margin-top:36px}
+.cta h2{color:var(--white)}
+.cta p{margin:4px 0 0;opacity:.9}
+.cta .btn{background:var(--white);color:var(--pine);border-color:var(--white)}
+footer.site{border-top:1px solid var(--line);padding-block:20px;font-size:13px;color:var(--ink-soft)}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+.printonly{display:none}
+.switch{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:24px}
+.sw{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--white);text-decoration:none;color:var(--ink)}
+.sw .n{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--sage);color:var(--pine-deep);font-weight:800}
+.sw b{display:block;font-family:var(--display);font-weight:600;font-size:18px}
+.sw small{display:block;color:var(--ink-soft);font-size:14px}
+body.t-assess .sw[data-tool="assess"],body.t-ready .sw[data-tool="ready"]{border-color:var(--pine);background:var(--sage)}
+body.t-assess .sw[data-tool="assess"] .n,body.t-ready .sw[data-tool="ready"] .n{background:var(--pine);color:var(--white)}
+body.t-assess #checklist,body.t-assess .intro-ready,body.t-ready #assessment,body.t-ready .intro-assess{display:none}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.fields label.f.wide{grid-column:1/-1}
+.choice{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.choice:last-child{border-bottom:0}
+.choice .cl-l{font-weight:700;font-size:14px;min-width:150px}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--cream);color:var(--ink);cursor:pointer;font-size:14px}
+.opt.on{background:var(--pine);border-color:var(--pine);color:var(--white)}
+.pbody{display:grid;gap:12px}
+.sub{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin:0}
+.counts{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.cnt{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--cream)}
+.cnt span{font-size:14px}
+.cnt .stp{display:flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+.cnt button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:var(--white);color:var(--pine);font-weight:800;cursor:pointer}
+.cnt output{min-width:18px;text-align:center;font-weight:700}
+.cnt .box{display:none}
+.rcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.rcard{display:grid;gap:8px}
+.rcard h3 input{font:inherit;border:0;border-bottom:1px dashed var(--line);background:transparent;color:var(--ink);width:100%}
+table.rated,table.dmg{width:100%;border-collapse:collapse;font-size:15px}
+table.rated td,table.dmg td,table.dmg th{padding:6px;border-bottom:1px solid var(--line);vertical-align:middle}
+table.dmg th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);text-align:left}
+table.dmg input{width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;padding:4px 0;color:var(--ink)}
+.blankonly{display:none}
+@media (prefers-reduced-motion:reduce){.progress i{transition:none}}
+
+/* ---------- PRINT ---------- */
+@page{size:letter;margin:12mm 12mm 18mm}
+@media print{
+  body{background:#fff;font-size:10.5pt;line-height:1.35;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .screenonly,header.site,.hero,.cta,footer.site,.toolbar,.progress,.ptext,.linkbtn{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .tool{border:0;padding:0}
+  .printonly{display:block}
+  .phead{display:flex;align-items:center;gap:12px;border-bottom:2.5pt solid var(--pine);padding-bottom:8pt;margin-bottom:8pt}
+  .phead img{width:58pt;height:58pt}
+  .phead .t{flex:1}
+  .phead .b{font-family:var(--display);font-weight:700;letter-spacing:.12em;color:var(--pine);font-size:16pt;line-height:1}
+  .phead .tg{font-family:var(--display);font-style:italic;font-size:9pt;color:var(--ink-soft)}
+  .phead h1{font-size:19pt;margin:4pt 0 0}
+  .phead .ut{font-family:var(--display);font-weight:600;color:var(--pine);font-size:13pt;text-align:right}
+  .phead .v{font-size:8pt;color:var(--ink-soft);text-align:right}
+  .meta{grid-template-columns:2fr 1fr 1fr 1fr;gap:10pt}
+  label.f{font-size:7.5pt}
+  label.f input{border:0;border-bottom:.75pt solid var(--ink);border-radius:0;padding:2pt 0;background:transparent;font-size:10pt}
+  .gate{margin-top:10pt;gap:5pt;break-inside:auto}
+  .gh{break-after:avoid}
+  h2{font-size:13pt}
+  h3{font-size:11.5pt}
+  .step{font-size:8pt}
+  .panel{border:.75pt solid var(--line);border-radius:5pt;padding:7pt 9pt;break-inside:avoid}
+  ul.cl input{width:10pt;height:10pt;margin-top:1.5pt;appearance:none;-webkit-appearance:none;border:1pt solid var(--pine);border-radius:2pt;background:#fff}
+  ul.cl input:checked{background:var(--pine)}
+  ul.cl input:checked+span{text-decoration:none;color:var(--ink)}
+  ul.cl li label{padding:1pt 0;gap:6pt}
+  body.u-two .rooms>.room:nth-child(3){grid-row:span 2}
+  body.u-three .rooms>.room:nth-child(1){grid-column:1;grid-row:1}
+  body.u-three .rooms>.room:nth-child(2){grid-column:1;grid-row:2 / span 2}
+  body.u-three .rooms>.room:nth-child(3){grid-column:2;grid-row:1 / span 2}
+  body.u-three .rooms>.room:nth-child(4){grid-column:2;grid-row:3}
+  body.u-studio .rooms>.room:nth-child(1){grid-column:1;grid-row:1}
+  body.u-studio .rooms>.room:nth-child(2){grid-column:2;grid-row:1 / span 2}
+  body.u-studio .rooms>.room:nth-child(3){grid-column:1;grid-row:2}
+  body.u-studio .gate:nth-of-type(3){break-before:page}
+  body.u-three .rooms{gap:5pt}
+  body.u-three .panel.room{padding:5pt 8pt;gap:2pt}
+  body.u-three ul.cl li label{padding:0;line-height:1.22}
+  body.u-three .cats{gap:2pt}
+  body.u-house .rooms{gap:5pt}
+  body.u-house .room{gap:2pt}
+  body.u-house .panel.room{padding:5pt 8pt}
+  body.u-house ul.cl li label{padding:0;line-height:1.22}
+  body.u-house .cats{gap:2pt}
+  .tests{font-size:9.5pt}
+  .tests td{padding:3.5pt 4pt}
+  .tests small{font-size:8pt}
+  .pf{display:none}
+  .pfp{display:table-cell;white-space:nowrap;font-size:8pt;font-weight:800;color:var(--ink-soft);text-align:right}
+  .pfp b{display:inline-block;width:9pt;height:9pt;border:1pt solid var(--pine);border-radius:2pt;vertical-align:-1.5pt;margin:0 2pt 0 6pt}
+  .pfp b.on{background:var(--pine)}
+  .tests td.notes{width:26%;border-bottom:.75pt solid var(--line)}
+  .pfp b{margin-right:8pt!important}
+  .rooms{display:grid;grid-template-columns:1fr 1fr;gap:7pt;align-items:start}
+  .room{align-content:start}
+  .panel.tp{break-inside:auto}
+  .tests tr{break-inside:avoid}
+  .room{break-inside:avoid;gap:4pt}
+  .cats{grid-template-columns:1fr;gap:4pt}
+  .cat h4{font-size:7.5pt;margin-bottom:1pt}
+  .twocol{columns:2;column-gap:14pt}
+  textarea{display:none}
+  .lines{display:block}
+  .lines div{border-bottom:.75pt solid var(--line);height:17pt}
+  .sign{display:grid;grid-template-columns:1fr 1fr;gap:24pt;margin-top:14pt}
+  .sign div{border-top:.75pt solid var(--ink);padding-top:3pt;font-size:8pt;color:var(--ink-soft)}
+  .pfoot{position:fixed;bottom:0;left:0;right:0;font-size:7.5pt;color:var(--ink-soft);display:flex;justify-content:space-between;border-top:.5pt solid var(--line);padding-top:3pt}
+  select{appearance:none;-webkit-appearance:none;border:0;border-bottom:.75pt solid var(--ink);border-radius:0;background:transparent}
+  table.lt{font-size:9.5pt}
+  table.lt th,table.lt td{padding:3pt 5pt}
+  .linen{overflow:visible;margin-top:6pt}
+  body.blank .interactiveBeds{display:none}
+  #assessment .gate{margin-top:8pt;break-inside:avoid}
+  #assessment .gate.rg{break-inside:auto}
+  #assessment ul.twocol{columns:auto;display:grid;grid-template-columns:1fr 1fr;column-gap:14pt}
+  .rcard .choice{flex-wrap:nowrap}
+  .rcard .opts{flex-wrap:nowrap;gap:1pt 6pt}
+  .rcard .opt{font-size:8.3pt;white-space:nowrap}
+  #assessment .panel{break-inside:avoid}
+  #assessment .panel.flow{break-inside:auto}
+  .fields{grid-template-columns:repeat(3,1fr);gap:6pt 12pt}
+  .fields label.f input{font-size:9.5pt}
+  .choice{padding:2.5pt 0;gap:2pt 8pt;border-bottom:.5pt solid var(--line)}
+  .choice .cl-l{font-size:9pt;min-width:105pt}
+  .opts{gap:1pt 9pt}
+  .opt{border:0;background:none!important;color:var(--ink)!important;padding:0;font-size:9pt;border-radius:0}
+  .opt::before{content:"";display:inline-block;width:7.5pt;height:7.5pt;border:1pt solid var(--pine);border-radius:50%;margin-right:3pt;vertical-align:-1pt}
+  .opt.on::before{background:var(--pine)}
+  .pbody{gap:5pt}
+  .sub{font-size:7.5pt}
+  .counts{grid-template-columns:repeat(3,1fr);gap:3pt 12pt}
+  .cnt{border:0;border-bottom:.5pt solid var(--line);border-radius:0;background:none;padding:2pt 0}
+  .cnt span{font-size:9pt}
+  .cnt button{display:none}
+  .cnt output{font-size:9.5pt}
+  body.blank .cnt output{display:none}
+  body.blank .cnt .box{display:inline-block;width:22pt;border-bottom:.75pt solid var(--ink);height:10pt}
+  .rcards{grid-template-columns:1fr 1fr;gap:6pt}
+  .rcard{break-inside:avoid;gap:3pt;padding:6pt 8pt!important}
+  .rcard h3{font-size:10.5pt}
+  .rcard h3 input{border-bottom:.75pt solid var(--line)}
+  .rcard .choice .cl-l{min-width:48pt}
+  .rcard .lines div{height:14pt}
+  table.rated,table.dmg{font-size:9pt}
+  table.rated td,table.dmg td,table.dmg th{padding:2.5pt 4pt}
+  table.dmg th{font-size:7pt}
+  table.dmg td{height:15pt}
+  table.dmg input{border:0}
+  body.blank .blankonly{display:block}
+  body.blank .filledonly{display:none}
+  #assessment .sign{grid-template-columns:2fr 1fr 1fr}
+  body.blank .blankBeds{display:block}
+}
+.lines,.sign,.blankBeds,.pfoot{display:none}
+@media print{.sign{display:grid}.pfoot{display:flex}.lines{display:block}body.blank .blankBeds{display:block}}
+.bedtable td.sz span{display:inline-block;margin-right:8pt}
+.bedtable td.sz span::before{content:"";display:inline-block;width:8pt;height:8pt;border:1pt solid var(--pine);border-radius:50%;margin-right:3pt;vertical-align:-1pt}
+</style>
+</head>
+<body>
+
+<header class="site screenonly">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="logo-primary.png" alt="MAIDEN — Clean Spaces, Inspiring Life"><span>MAIDEN</span></a>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn btn-ghost" href="tel:+17802388998">780-238-8998</a>
+      <a class="btn btn-primary" href="index.html#book">Book a Visit</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero screenonly">
+  <div class="wrap">
+    <div class="eyebrow">How we work</div>
+    <h1>Every space starts with a walk-through</h1>
+    <p class="lede">Before we quote, we see the space and write down what we find. That record becomes the scope in your proposal, so nothing is guessed and nothing is missed. New rental units then get a Guest-Ready Setup before the first guest.</p>
+    <div class="switch" role="tablist" aria-label="Checklist">
+      <a class="sw" href="#assessment" data-tool="assess" role="tab"><span class="n">1</span><span><b>Site Assessment</b><small>First visit to any space: homes, offices, rentals</small></span></a>
+      <a class="sw" href="#setup" data-tool="ready" role="tab"><span class="n">2</span><span><b>Guest-Ready Setup</b><small>AirBnB add-on: a new unit made ready for its first guest</small></span></a>
+    </div>
+    <div class="pillars intro-assess">
+      <div class="pillar"><h3>Seen, then written down</h3><p>Access, pets, care notes, every room and any existing damage go on paper before any work starts.</p></div>
+      <div class="pillar"><h3>Sized to the space</h3><p>One studio or a five-bedroom house or an office: the checklist adds a card for every room you have.</p></div>
+      <div class="pillar"><h3>The basis for your proposal</h3><p>What we record becomes the scope, cadence and terms in your proposal or Property Card.</p></div>
+    </div>
+    <div class="pillars intro-ready">
+      <div class="pillar"><h3>Tested, not assumed</h3><p>Water heater, furnace, washer, dryer, dishwasher and the breaker panel get a real run before anyone checks in.</p></div>
+      <div class="pillar"><h3>Linen sized to your beds</h3><p>Tell us twin, double, queen or king and we set a par of three sets, so turnovers never wait on the wash.</p></div>
+      <div class="pillar"><h3>Every room, one standard</h3><p>Each room is checked for its furniture, its finishing touches and its guest supplies, then handed over with a list of anything still open.</p></div>
+    </div>
+  </div>
+</section>
+
+<main class="tool" id="assessment">
+  <div class="wrap">
+    <div class="printonly phead">
+      <img src="logo-primary.png" alt="MAIDEN">
+      <div class="t"><div class="b">MAIDEN</div><div class="tg">Clean Spaces, Inspiring Life.</div><h1>Site Assessment</h1></div>
+      <div><div class="ut">First visit</div><div class="v" id="aVer"></div></div>
+    </div>
+    <div class="screenonly">
+      <div class="eyebrow">Step 1 · Site Assessment</div>
+      <h2 style="margin-top:6px">What we record on the first visit</h2>
+    </div>
+    <div class="toolbar">
+      <p class="note" style="max-width:52ch">Answers stay on this device only. Nothing is sent to us until you share it.</p>
+      <div class="prints">
+        <button class="btn btn-ghost" id="aPrintBlank" type="button">Print blank sheet</button>
+        <button class="btn btn-ghost" id="aPrintFilled" type="button">Print this assessment</button>
+      </div>
+    </div>
+    <div id="aParts"></div>
+    <section class="gate">
+      <div class="sign"><div>Assessed by — signature</div><div>Client — initials</div><div>Date</div></div>
+    </section>
+    <button class="linkbtn screenonly" id="aReset" type="button" style="margin-top:20px">Clear this assessment</button>
+    <div class="cta screenonly">
+      <div><h2>Want us to see your space?</h2><p>Book a first visit. We walk through it with you, then send your proposal.</p></div>
+      <a class="btn" href="index.html#book">Book a Visit</a>
+    </div>
+  </div>
+</main>
+
+<main class="tool" id="checklist" data-anchor="setup">
+  <div class="wrap">
+    <div class="printonly phead">
+      <img src="logo-primary.png" alt="MAIDEN">
+      <div class="t"><div class="b">MAIDEN</div><div class="tg">Clean Spaces, Inspiring Life.</div><h1>Guest-Ready Setup</h1></div>
+      <div><div class="ut" id="pUnit"></div><div class="v" id="pVer"></div></div>
+    </div>
+
+    <div class="screenonly">
+      <div class="eyebrow">Step 2 · Guest-Ready Setup · AirBnB add-on</div>
+      <h2 style="margin-top:6px">Walk through it with us</h2>
+    </div>
+
+    <div class="toolbar">
+      <div class="tabs" role="group" aria-label="Unit type" id="tabs"></div>
+      <div class="prints">
+        <button class="btn btn-ghost" id="printBlank" type="button">Print blank sheet</button>
+        <button class="btn btn-ghost" id="printFilled" type="button">Print this unit</button>
+      </div>
+    </div>
+
+    <div class="meta">
+      <label class="f">Site / unit<input type="text" id="fUnit" autocomplete="off"></label>
+      <label class="f">Date<input type="text" id="fDate" placeholder="YYYY-MM-DD" autocomplete="off"></label>
+      <label class="f">MAIDEN lead<input type="text" id="fLead" autocomplete="off"></label>
+      <label class="f">Visit<input type="text" id="fVisit" placeholder="Setup · Rush · Regular" autocomplete="off"></label>
+    </div>
+    <div class="progress"><i id="bar"></i></div>
+    <div class="ptext" id="ptext"></div>
+
+    <section class="gate">
+      <div class="gh"><span class="step">Gate 1</span><h2>Before the final clean is booked</h2></div>
+      <div class="panel"><p class="note" style="margin-bottom:6px">The host confirms each item. If any are open, the final clean moves to a later date.</p><ul class="cl twocol" id="pre"></ul></div>
+    </section>
+
+    <section class="gate">
+      <div class="gh"><span class="step">Gate 2</span><h2>Utilities &amp; appliance tests</h2></div>
+      <div class="panel tp"><table class="tests" id="tests"></table></div>
+    </section>
+
+    <section class="gate">
+      <div class="gh"><span class="step">Gate 3</span><h2>Beds &amp; linen par</h2></div>
+      <div class="panel">
+        <div class="interactiveBeds">
+          <div class="bedgrid" id="beds"></div>
+          <button class="linkbtn screenonly" id="addBed" type="button" style="margin-top:8px">Add a sofa bed or extra bed</button>
+          <div class="linen"><table class="lt" id="linen"></table></div>
+        </div>
+        <div class="blankBeds"><table class="lt bedtable" id="bedBlank"></table><table class="lt" id="linenBlank" style="margin-top:6pt"></table></div>
+        <p class="note" style="margin-top:6px" id="parNote"></p>
+      </div>
+    </section>
+
+    <section class="gate">
+      <div class="gh"><span class="step">Gate 4</span><h2>Room by room</h2></div>
+      <div class="rooms" id="rooms"></div>
+    </section>
+
+    <section class="gate">
+      <div class="gh"><span class="step">Gate 5</span><h2>Open items for the host</h2></div>
+      <div class="panel">
+        <textarea id="fIssues" placeholder="For example: living room door lock not closing fully."></textarea>
+        <div class="lines"><div></div><div></div><div></div><div></div><div></div></div>
+      </div>
+      <div class="sign"><div>MAIDEN lead — signature</div><div>Host or representative — initials</div></div>
+    </section>
+
+    <button class="linkbtn screenonly" id="reset" type="button" style="margin-top:20px">Clear this unit's ticks</button>
+
+    <div class="cta screenonly">
+      <div><h2>Opening a new rental?</h2><p>Add a Guest-Ready Setup to your AirBnB Servicing. Ask us on a quick call.</p></div>
+      <a class="btn" href="index.html#book">Book a Setup</a>
+    </div>
+
+    <div class="pfoot"><span>MAIDEN · 780-238-8998 · hello.maidenyeg@gmail.com · maidenyeg.ca</span><span id="pfVer"></span></div>
+  </div>
+</main>
+
+<footer class="site screenonly">
+  <div class="wrap">
+    <span>© 2026 Maiden Cleaning Service, operating as MAIDEN — South West Edmonton, AB</span>
+    <span><a href="index.html">maidenyeg.ca</a> · Clean Spaces, Inspiring Life</span>
+  </div>
+</footer>
+
+<script src="readiness-items.js"></script>
+<script src="assessment-items.js"></script>
+<script>
+(function(){
+const R=window.MAIDEN_READINESS,CAT={P:"Physical",D:"Decorative",C:"Consumables"};
+const qs=new URLSearchParams(location.search);
+let u=qs.get("sheet")||"",S={};
+const BLANK=qs.has("blank")&&qs.get("tool")!=="assess";
+try{if(!u)u=localStorage.getItem("mr-last")||""}catch(e){}
+if(!R.units[u])u="two";
+const load=()=>{if(BLANK){S={};return}try{S=JSON.parse(localStorage.getItem("mr-"+u)||"{}")}catch(e){S={}}};
+const save=()=>{if(BLANK)return;try{localStorage.setItem("mr-"+u,JSON.stringify(S))}catch(e){}};
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+const cb=(k,t)=>`<li><label><input type="checkbox" id="${k}" data-k="${k}" ${S[k]?"checked":""}><span>${esc(t)}</span></label></li>`;
+const $=id=>document.getElementById(id);
+const verText=`Checklist v${R.version} · ${R.asOf}`;
+
+function bedCount(){return R.units[u].beds+(S.extra||0)}
+function bedSize(i){return S["bed"+i]||(i<R.units[u].beds?"Queen":"Twin")}
+
+function render(){
+  load();const d=R.units[u];
+  $("tabs").innerHTML=Object.entries(R.units).map(([k,v])=>`<button type="button" data-u="${k}" aria-pressed="${k===u}">${esc(v.label)}</button>`).join("");
+  $("pUnit").textContent=d.label;$("pVer").textContent=verText;$("pfVer").textContent=verText;
+  [["fUnit","unit"],["fDate","date"],["fLead","lead"],["fVisit","visit"],["fIssues","issues"]].forEach(([id,k])=>$(id).value=S["f_"+k]||"");
+  $("pre").innerHTML=R.preconditions.map((t,i)=>cb("pre"+i,t)).join("");
+  $("tests").innerHTML=d.tests.map(k=>{const t=R.tests[k],v=S["t_"+k];
+    return `<tr><td>${esc(t[0])}<small>${esc(t[1])}</small></td>
+    <td class="pfp">Pass<b class="${v==="pass"?"on":""}"></b>Fail<b class="${v==="fail"?"on":""}"></b>N/A<b class="${v==="na"?"on":""}"></b></td>
+    <td><div class="pf">${[["pass","Pass"],["fail","Fail"],["na","N/A"]].map(([v2,l])=>`<button type="button" data-t="${k}" data-v="${v2}" class="${v===v2?"on":""}">${l}</button>`).join("")}</div></td></tr>`}).join("");
+  let bh="";for(let i=0;i<bedCount();i++){const lab=i<d.beds?`Bed ${i+1}`:`Extra bed ${i-d.beds+1}`;
+    bh+=`<label class="f">${lab}<select id="bed${i}" data-b="${i}">${Object.keys(R.bedSizes).map(s=>`<option ${s===bedSize(i)?"selected":""}>${s}</option>`).join("")}</select></label>`}
+  $("beds").innerHTML=bh;
+  const rows=[];for(let i=0;i<d.beds+1;i++)rows.push(`<tr><td>${i<d.beds?"Bed "+(i+1):"Extra / sofa bed"}</td><td class="sz">${Object.keys(R.bedSizes).map(s=>`<span>${s}</span>`).join("")}</td><td style="width:22%;border-bottom:.75pt solid var(--line)"></td></tr>`);
+  $("bedBlank").innerHTML=`<tr><th>Bed</th><th>Size (circle one)</th><th>Room</th></tr>`+rows.join("");
+  $("linenBlank").innerHTML=`<tr><th>Item</th><th>Rule</th><th style="text-align:right">Count</th></tr>`+
+    [["Sheet sets (by size)","3 per bed"],["Duvet covers (by size)","3 per bed"],["Pillowcases","3 per pillow"],["Bath towels","3 per guest"],["Hand towels","3 per guest"],["Face towels","3 per guest"]]
+    .map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td style="width:22%;border-bottom:.75pt solid var(--line)"></td></tr>`).join("");
+  $("parNote").textContent=`Par of ${R.par}: one set in use, one in the wash, one spare.`;
+  linen();
+  $("rooms").innerHTML=d.rooms.map(([name,key],ri)=>{const r=R.rooms[key];
+    return `<div class="panel room"><h3>${esc(name)}</h3><div class="cats">${["P","D","C"].filter(c=>r[c]&&r[c].length).map(c=>`<div class="cat"><h4 class="${c}">${CAT[c]}</h4><ul class="cl">${r[c].map((t,i)=>cb(`r${ri}${c}${i}`,t)).join("")}</ul></div>`).join("")}</div></div>`}).join("");
+  document.body.classList.toggle("blank",BLANK);
+  document.body.className=document.body.className.replace(/\bu-\S+/g,"").trim();document.body.classList.add("u-"+u);
+  prog();
+}
+function linen(){
+  const p=R.par,by={};let guests=0,pcs={};
+  for(let i=0;i<bedCount();i++){const s=bedSize(i),z=R.bedSizes[s];guests+=z.sleeps;by[s]=(by[s]||0)+1;pcs[z.pillowcase]=(pcs[z.pillowcase]||0)+z.pillows}
+  const rows=[];
+  Object.entries(by).forEach(([s,n])=>{rows.push([`${s} sheet sets`,n*p]);rows.push([`${s} duvet covers`,n*p])});
+  Object.entries(pcs).forEach(([k,n])=>rows.push([`${k} pillowcases`,n*p]));
+  rows.push(["Bath towels",guests*p],["Hand towels",guests*p],["Face towels",guests*p]);
+  $("linen").innerHTML=`<tr><th>Item · sleeps ${guests}</th><th style="text-align:right">Par</th></tr>`+rows.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td></tr>`).join("");
+}
+function prog(){
+  const boxes=[...document.querySelectorAll("#checklist input[type=checkbox]")],t=R.units[u].tests;
+  const done=boxes.filter(b=>b.checked).length+t.filter(k=>S["t_"+k]==="pass"||S["t_"+k]==="na").length,tot=boxes.length+t.length;
+  const f=t.filter(k=>S["t_"+k]==="fail").length;
+  $("bar").style.width=(100*done/tot)+"%";
+  $("ptext").textContent=`${done} of ${tot} ready`+(f?` · ${f} failed ${f>1?"tests":"test"}`:"");
+}
+document.addEventListener("click",e=>{const t=e.target.closest("button");if(!t)return;
+  if(t.dataset.u){u=t.dataset.u;try{localStorage.setItem("mr-last",u)}catch(x){}render()}
+  else if(t.dataset.t){const k="t_"+t.dataset.t;S[k]=S[k]===t.dataset.v?null:t.dataset.v;save();render()}
+  else if(t.id==="addBed"){S.extra=(S.extra||0)+1;save();render()}
+  else if(t.id==="reset"){S={};save();render()}
+  else if(t.id==="printBlank"){const keep=S;S={};document.body.classList.add("blank");render2blank();window.print();S=keep;document.body.classList.remove("blank");render()}
+  else if(t.id==="printFilled"){window.print()}
+});
+function render2blank(){document.querySelectorAll("#checklist input[type=checkbox]").forEach(b=>b.checked=false);
+  document.querySelectorAll("#checklist input[type=text]").forEach(b=>b.value="");document.querySelectorAll(".pfp b").forEach(b=>b.classList.remove("on"))}
+document.addEventListener("change",e=>{const t=e.target;
+  if(t.dataset.k){S[t.dataset.k]=t.checked;save();prog()}
+  else if(t.dataset.b){S["bed"+t.dataset.b]=t.value;save();linen()}});
+document.addEventListener("input",e=>{const m={fUnit:"unit",fDate:"date",fLead:"lead",fVisit:"visit",fIssues:"issues"}[e.target.id];if(m){S["f_"+m]=e.target.value;save()}});
+render();
+})();
+</script>
+<script>
+(function(){
+const A=window.MAIDEN_ASSESSMENT,$=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+const qs=new URLSearchParams(location.search);
+let BLANK=qs.has("blank")&&qs.get("tool")==="assess",S={};
+const KEY="ma-current";
+const load=()=>{if(BLANK){S={};return}try{S=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){S={}}};
+const save=()=>{if(BLANK)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+/* ---- tool switch ---- */
+function setTool(t){document.body.classList.toggle("t-assess",t==="assess");document.body.classList.toggle("t-ready",t==="ready");
+  try{localStorage.setItem("m-tool",t)}catch(e){}}
+function toolFromHash(){const h=location.hash.replace("#","");if(h==="assessment")return"assess";if(h==="setup"||h==="checklist")return"ready";return null}
+let start=qs.get("tool")||toolFromHash();
+if(!start&&qs.get("sheet"))start="ready";
+if(!start){try{start=localStorage.getItem("m-tool")}catch(e){}}
+setTool(start==="ready"?"ready":"assess");
+window.addEventListener("hashchange",()=>{const t=toolFromHash();if(t)setTool(t)});
+
+/* ---- building blocks ---- */
+const field=(k,label,wide)=>`<label class="f${wide?" wide":""}">${esc(label)}<input type="text" id="${k}" data-a="${k}" value="${esc(S[k])}" autocomplete="off"></label>`;
+const choice=(k,label,opts)=>`<div class="choice"><span class="cl-l">${esc(label)}</span><span class="opts">${opts.map(o=>`<button type="button" class="opt${S[k]===o?" on":""}" data-ac="${k}" data-av="${esc(o)}">${esc(o)}</button>`).join("")}</span></div>`;
+const check=(k,t)=>`<li><label><input type="checkbox" id="${k}" data-ak="${k}" ${S[k]?"checked":""}><span>${esc(t)}</span></label></li>`;
+const wideField=id=>/notes|priorities|exclusions|recommend|terms|open|careNotes|site/i.test(id);
+
+function roomCard(key,title,look){
+  return `<div class="panel rcard"><h3><input type="text" id="${key}_n" data-a="${key}_n" value="${esc(S[key+"_n"]??title)}" aria-label="Room name" placeholder="Room"></h3>
+    ${A.ratings.map((r,i)=>choice(`${key}_r${i}`,r[0],r[1])).join("")}
+    <p class="sub" style="margin-top:4px">Needs attention or in scope</p>
+    <ul class="cl twocol">${look.map((t,i)=>check(`${key}_l${i}`,t)).join("")}</ul>
+    ${BLANK?`<p class="sub">Notes</p><div class="lines"><div></div><div></div></div>`:`<label class="f wide">Notes<input type="text" id="${key}_x" data-a="${key}_x" value="${esc(S[key+"_x"])}" autocomplete="off"></label>`}</div>`;
+}
+function roomsHTML(){
+  if(BLANK){let h="";for(let i=0;i<A.blankRoomCards;i++)h+=roomCard(`rb${i}`,"",A.blankLook);
+    return `<p class="note">One card per room. For more rooms, print the page with four cards again.</p><div class="rcards">${h}</div>`}
+  let h="";A.counts.forEach(([t])=>{const n=cnt(t),rt=A.roomTypes[t];for(let i=1;i<=n;i++)h+=roomCard(`r_${t}_${i}`,n>1?`${rt.label} ${i}`:rt.label,rt.look)});
+  return h?`<div class="rcards">${h}</div>`:`<p class="note">Set the room counts in the Space profile and a card appears here for each room.</p>`;
+}
+const cnt=t=>{const v=S["n_"+t];if(v==null){const d=A.counts.find(c=>c[0]===t);return d?d[2]:0}return v};
+
+function partHTML(P,n){
+  let b="";
+  if(P.note)b+=`<p class="note">${esc(P.note)}</p>`;
+  if(P.fields)b+=`<div class="fields">${P.fields.map(([id,l])=>field(`f_${P.id}_${id}`,l,wideField(id))).join("")}</div>`;
+  if(P.choices)b+=`<div>${P.choices.map((c,i)=>choice(`c_${P.id}_${i}`,c[0],c[1])).join("")}</div>`;
+  if(P.counts)b+=`<p class="sub">Rooms in the space</p><div class="counts">${A.counts.map(([t,l])=>`<div class="cnt"><span>${esc(l)}</span><span class="stp"><button type="button" data-cn="${t}" data-d="-1" aria-label="Fewer ${esc(l)}">−</button><output>${cnt(t)}</output><i class="box"></i><button type="button" data-cn="${t}" data-d="1" aria-label="More ${esc(l)}">+</button></span></div>`).join("")}</div>`;
+  if(P.checks)b+=`${P.checksTitle?`<p class="sub">${esc(P.checksTitle)}</p>`:""}<ul class="cl twocol">${P.checks.map((t,i)=>check(`k_${P.id}_${i}`,t)).join("")}</ul>`;
+  if(P.rated)b+=`<table class="rated">${P.rated.items.map((t,i)=>`<tr><td>${esc(t)}</td><td><span class="opts">${P.rated.options.map(o=>`<button type="button" class="opt${S[`w_${i}`]===o?" on":""}" data-ac="w_${i}" data-av="${esc(o)}">${esc(o)}</button>`).join("")}</span></td></tr>`).join("")}</table>`;
+  if(P.damage){b+=`<p class="sub">Existing damage log</p><p class="note">${esc(P.damage.note)}</p><table class="dmg"><tr><th style="width:28%">Where</th><th>What we saw</th><th style="width:14%">Photo taken</th></tr>${Array.from({length:P.damage.rows},(_,r)=>`<tr>${[0,1,2].map(c=>`<td><input type="text" id="d_${r}_${c}" data-a="d_${r}_${c}" value="${esc(S[`d_${r}_${c}`])}" aria-label="Damage row ${r+1}"></td>`).join("")}</tr>`).join("")}</table>`}
+  if(P.rooms)return `<section class="gate rg" id="a_${P.id}"><div class="gh"><span class="step">Part ${n}</span><h2>${esc(P.title)}</h2></div>${roomsHTML()}</section>`;
+  return `<section class="gate" id="a_${P.id}"><div class="gh"><span class="step">Part ${n}</span><h2>${esc(P.title)}</h2></div><div class="panel pbody${P.rated||P.damage?" flow":""}">${b}</div></section>`;
+}
+function render(){
+  load();
+  $("aVer").textContent=`Checklist v${A.version} · ${A.asOf}`;
+  $("aParts").innerHTML=A.parts.map((P,i)=>partHTML(P,i+1)).join("");
+  if(BLANK||document.body.classList.contains("t-assess"))document.body.classList.toggle("blank",BLANK);
+}
+/* events, scoped to the assessment */
+const root=$("assessment");
+root.addEventListener("click",e=>{const t=e.target.closest("button");if(!t)return;
+  if(t.dataset.ac){const k=t.dataset.ac;S[k]=S[k]===t.dataset.av?null:t.dataset.av;save();
+    t.parentNode.querySelectorAll(".opt").forEach(b=>b.classList.toggle("on",b===t&&S[k]!=null))}
+  else if(t.dataset.cn){const k="n_"+t.dataset.cn;S[k]=Math.max(0,Math.min(12,cnt(t.dataset.cn)+(+t.dataset.d)));save();render()}
+  else if(t.id==="aReset"){S={};save();render()}
+  else if(t.id==="aPrintBlank"){BLANK=true;render();window.print();BLANK=false;render()}
+  else if(t.id==="aPrintFilled"){window.print()}
+});
+root.addEventListener("change",e=>{const t=e.target;if(t.dataset.ak){S[t.dataset.ak]=t.checked;save()}});
+root.addEventListener("input",e=>{const t=e.target;if(t.dataset.a){S[t.dataset.a]=t.value;save()}});
+render();
+})();
+</script>
+</body>
+</html>
